@@ -5,7 +5,7 @@
 ====================================================================
 
 
-Author                 : <Mohamed BEN ALI
+Author                 : Mohamed BEN ALI
 
 NOM DU PROJET          : CreditSmart Analytics
 
