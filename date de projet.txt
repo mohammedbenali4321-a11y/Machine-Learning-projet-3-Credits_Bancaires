@@ -5,11 +5,11 @@
 ====================================================================
 
 
-Author                 : Mohamed BEN ALI
+AUTHOR                 : Mohamed BEN ALI
 
 NOM DU PROJET          : CreditSmart Analytics
 
-prof                   : SALHI
+PROF                   : SALHI
 
 DOMAINE                : Data Science / Data Analyst / Machine Learning / Risk Management
 
