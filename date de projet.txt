@@ -9,9 +9,9 @@ AUTHOR                 : Mohamed BEN ALI
 
 GEOUP                  : IA103
 
-NOM DU PROJET          : CreditSmart Analytics
-
 PROF                   : SALHI
+
+NOM DU PROJET          : CreditSmart Analytics
 
 DOMAINE                : Data Science / Data Analyst / Machine Learning / Risk Management
 
