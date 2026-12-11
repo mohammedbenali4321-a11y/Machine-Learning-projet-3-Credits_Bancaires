@@ -7,9 +7,9 @@
 
 AUTHOR                 : Mohamed BEN ALI
 
-GEOUP                  : IA103
-
 PROF                   : SALHI
+
+GEOUP                  : IA103
 
 NOM DU PROJET          : CreditSmart Analytics
 
